@@ -5,4 +5,4 @@ The goal of this project was to build a simple robot that could balance a ball o
 
 Here's a list of materials that I ended up using on the project:
 * Raspberry Pi 3 
-* https://www.amazon.com/Vilros-Raspberry-Clear-Power-Supply/dp/B01D92SSX6/ref=sr_1_9?s=pc&ie=UTF8&qid=1523636281&sr=1-9&keywords=raspberry+pi+3
+   * https://www.amazon.com/Vilros-Raspberry-Clear-Power-Supply/dp/B01D92SSX6/ref=sr_1_9?s=pc&ie=UTF8&qid=1523636281&sr=1-9&keywords=raspberry+pi+3
