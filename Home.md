@@ -30,8 +30,12 @@ I first split up the dynamics into two equations: 1) the XZ plane and 2) the YZ 
 
 ![ball balancing robot](https://github.com/natd89/robotic_vision_final_project/blob/master/fbd_bb_robot.png)
 
-This of course is a very broad simplification of the actual dynamics. When the _full_ equations of motion are linearized they simplify quite nicely, and the separate 2-D views are an appropriate approximation. ![theta](https://latex.codecogs.com/gif.latex?%5Ctheta) and ![phi](https://latex.codecogs.com/gif.latex?%5CPhi) are defined as positive rotations about the x and y axes respectively. Thus the forces acting on the ball in the x and y direction are:
+This of course is a very broad simplification of the actual dynamics. When the _full_ equations of motion are linearized they simplify quite nicely, and the separate 2-D views are an appropriate approximation. ![theta](https://latex.codecogs.com/gif.latex?%5Ctheta) and ![phi](https://latex.codecogs.com/gif.latex?%5CPhi) are defined as positive rotations about the x and y axes respectively. Thus the forces acting on the ball in the x and y directions are:
 
-![force in x](https://latex.codecogs.com/gif.latex?F_%7Bx%7D%20%3D%20mgsin%28%5Ctheta%29) , ![force in y](https://latex.codecogs.com/gif.latex?F_%7By%7D%20%3D%20-mgsin%28%5Cphi%29)
+![force in x](https://latex.codecogs.com/gif.latex?F_%7Bx%7D%20%3D%20mgsin%28%5Ctheta%29)    and   ![force in y](https://latex.codecogs.com/gif.latex?F_%7By%7D%20%3D%20-mgsin%28%5Cphi%29)
+
+Using these two equations the state space representation takes on the form:
+
+![ball balancing robot equations of motion](https://latex.codecogs.com/gif.latex?%7B%5Cbegin%7Bbmatrix%7D%20%5Cdot%7Bx%7D%5C%5C%20%5Cdot%7By%7D%5C%5C%20%5Cddot%7Bx%7D%5C%5C%20%5Cddot%7By%7D%7D%20%5Cend%7Bbmatrix%7D%7D%3D%7B%5Cbegin%7Bbmatrix%7D%200%26%200%26%201%26%200%5C%5C%200%26%200%26%200%26%201%5C%5C%200%26%200%26%200%26%200%5C%5C%200%26%200%26%200%26%200%20%5Cend%7Bbmatrix%7D%5Cbegin%7Bbmatrix%7D%20x%5C%5C%20y%5C%5C%20%5Cdot%7Bx%7D%5C%5C%20%5Cdot%7By%7D%20%5Cend%7Bbmatrix%7D&plus;%5Cbegin%7Bbmatrix%7D%200%20%26%200%5C%5C%200%26%200%5C%5C%20g%26%200%5C%5C%20-g%260%20%5Cend%7Bbmatrix%7D%5Cbegin%7Bbmatrix%7D%20u_%7B1%7D%5C%5C%20u_%7B2%7D%20%5Cend%7Bbmatrix%7D)
 # Robot Control 
 # Robot Vision
