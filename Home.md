@@ -30,6 +30,6 @@ I first split up the dynamics into two equations: 1) the XZ plane and 2) the YZ 
 
 ![ball balancing robot](https://github.com/natd89/robotic_vision_final_project/blob/master/fbd_bb_robot.png)
 
-This of course is a very broad simplification of the actual dynamics. When the _full_ equations of motion are linearized they simplify quite nicely, and the separate 2-D views are an appropriate approximation. \theta is defined as a positive rotation about the x axis and \phi is defined as a positive rotation about the y axis.
+This of course is a very broad simplification of the actual dynamics. When the _full_ equations of motion are linearized they simplify quite nicely, and the separate 2-D views are an appropriate approximation. ![\theta](https://latex.codecogs.com/svg.latex?x%3D%5Cfrac%7B-b%5Cpm%5Csqrt%7Bb%5E2-4ac%7D%7D%7B2a%7D) is defined as a positive rotation about the x axis and \phi is defined as a positive rotation about the y axis.
 # Robot Control 
 # Robot Vision
