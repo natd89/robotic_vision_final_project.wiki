@@ -3,7 +3,7 @@ Welcome to the robotic_vision_final_project wiki!
 
 The goal of this project was to build a simple robot that could balance a ball on a platform while simultaneously controlling the ball's position, using a raspberry pi and two servo motors.  The RPi 3 would be used to run the computer vision and control algorithms. The RPi camera would be used for position feedback for the controller.
 
-This project is broken up into three sections: 1) _robot dynamics_, 2) _robot control_, and 3) _computer vision_. Each topic will be discussed in their respective sections. To start out, here's a list of materials that I ended up using on the project:
+This project is broken up into three sections: 1) _Robot Dynamics_, 2) _Robot Control_, and 3) _Robot vision_. Each topic will be discussed in their respective sections. To start out, here's a list of materials that I ended up using on the project:
 
 1. Raspberry Pi 3 
    * https://www.amazon.com/Vilros-Raspberry-Clear-Power-Supply/dp/B01D92SSX6/ref=sr_1_9?s=pc&ie=UTF8&qid=1523636281&sr=1-9&keywords=raspberry+pi+3
@@ -23,4 +23,10 @@ This project is broken up into three sections: 1) _robot dynamics_, 2) _robot co
    * capacitors
    * LEDs
 
-## Robot Dynamics
+# Robot Dynamics
+A note before I discuss the dynamics of the system. The only reason to develop dynamic equations is to come up with a model that can be used for model based control or simulation. Simulating the robot was out of the scope of this project, so I ignore that, but I was interested in using LQR for the controller. Since LQR is model based control I needed the dynamics of the system which were relatively straight forward.
+
+I first split up the dynamics into two equations: 1) the XZ plane and 2) the YZ plane. 
+
+# Robot Control 
+# Robot Vision
