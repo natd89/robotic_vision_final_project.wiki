@@ -31,6 +31,7 @@ I first split up the dynamics into two equations: 1) the XZ plane and 2) the YZ 
 ![ball balancing robot](https://github.com/natd89/robotic_vision_final_project/blob/master/fbd_bb_robot.png)
 
 This of course is a very broad simplification of the actual dynamics. When the _full_ equations of motion are linearized they simplify quite nicely, and the separate 2-D views are an appropriate approximation. ![theta](https://latex.codecogs.com/gif.latex?%5Ctheta) and ![phi](https://latex.codecogs.com/gif.latex?%5CPhi) are defined as positive rotations about the x and y axes respectively. Thus the forces acting on the ball in the x and y direction are:
-![force in x](https://latex.codecogs.com/gif.latex?F_%7Bx%7D%20%3D%20mgsin%28%5Ctheta%29) and ![force in y](https://latex.codecogs.com/gif.latex?F_%7Bx%7D%20%3D%20-mgsin%28%5Cphi%29)
+
+![force in x](https://latex.codecogs.com/gif.latex?F_%7Bx%7D%20%3D%20mgsin%28%5Ctheta%29) , ![force in y](https://latex.codecogs.com/gif.latex?F_%7By%7D%20%3D%20-mgsin%28%5Cphi%29)
 # Robot Control 
 # Robot Vision
