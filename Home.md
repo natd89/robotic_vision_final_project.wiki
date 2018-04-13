@@ -34,8 +34,14 @@ This of course is a very broad simplification of the actual dynamics. When the _
 
 ![force in x](https://latex.codecogs.com/gif.latex?F_%7Bx%7D%20%3D%20mgsin%28%5Ctheta%29)    and   ![force in y](https://latex.codecogs.com/gif.latex?F_%7By%7D%20%3D%20-mgsin%28%5Cphi%29)
 
-Using these two equations the state space representation takes on the form:
+Using these two equations the state space representation is shown below as:
 
 ![ball balancing robot equations of motion](https://latex.codecogs.com/gif.latex?%7B%5Cbegin%7Bbmatrix%7D%20%5Cdot%7Bx%7D%5C%5C%20%5Cdot%7By%7D%5C%5C%20%5Cddot%7Bx%7D%5C%5C%20%5Cddot%7By%7D%7D%20%5Cend%7Bbmatrix%7D%7D%3D%7B%5Cbegin%7Bbmatrix%7D%200%26%200%26%201%26%200%5C%5C%200%26%200%26%200%26%201%5C%5C%200%26%200%26%200%26%200%5C%5C%200%26%200%26%200%26%200%20%5Cend%7Bbmatrix%7D%5Cbegin%7Bbmatrix%7D%20x%5C%5C%20y%5C%5C%20%5Cdot%7Bx%7D%5C%5C%20%5Cdot%7By%7D%20%5Cend%7Bbmatrix%7D&plus;%5Cbegin%7Bbmatrix%7D%200%20%26%200%5C%5C%200%26%200%5C%5C%20g%26%200%5C%5C%20-g%260%20%5Cend%7Bbmatrix%7D%5Cbegin%7Bbmatrix%7D%20u_%7B1%7D%5C%5C%20u_%7B2%7D%20%5Cend%7Bbmatrix%7D)
+
 # Robot Control 
+
+We can now use the equations of motion to form an LQR controller. In order to do this I had to install the python control systems library found at http://python-control.readthedocs.io/en/latest/intro.html. The function to use is the `control.lqr(A,B,Q,R)`
+
+https://github.com/natd89/robotic_vision_final_project/blob/master/lqr_control.py 
+
 # Robot Vision
