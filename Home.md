@@ -1,7 +1,9 @@
-# Project Goal
+# Project Overview
 Welcome to the robotic_vision_final_project wiki!
 
-The goal of this project was to build a simple robot that could balance a ball on a platform while simultaneously controlling the ball's position, using a raspberry pi and two servo motors.
+The goal of this project was to build a simple robot that could balance a ball on a platform while simultaneously controlling the ball's position, using a raspberry pi and two servo motors.  The RPi 3 would be used to run the computer vision and control algorithms. The RPi camera would be used for position feedback for the controller.
+
+This project is broken up into three sections: 1) _robot dynamics_, 2) _robot control_, and 3) _computer vision_. 
 
 Here's a list of materials that I ended up using on the project:
 
