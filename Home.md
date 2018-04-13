@@ -58,3 +58,10 @@ Most of the performance improvement was due to the integrator getting rid of mos
 ![](https://img00.deviantart.net/8f5c/i/2015/233/1/a/_arduino_r___like_pro_mini_pinout_diagram_by_adlerweb-d96h91k.png)
 # Robot Vision
 
+Using OpenCV on the RPi was not as straight forward as it usually is in Linux. The first obstacle is downloading it on the RPi, but there are some good helps online if you google 'how to install OpenCV on Raspberry Pi 3'. The second obstacle was figuring out how to access and get information from the RPi camera. The link that helped me the most in overcoming this obstacle is below:
+
+ https://www.pyimagesearch.com/2015/03/30/accessing-the-raspberry-pi-camera-with-opencv-and-python/
+
+I had to modify the image size in order to get the frame rate I wanted. I wanted more than 30 frames per second, but when I first turned on the camera and ran my code, I was getting frames at about 5hz. I needed more so I had to shrink my image size down quite a bit. The lowest resolution I used was 160x128. This still gave me a good enough resolution for positioning. A length of 128 pixels was equivalent to about 6 inches, which meant that my position resolution was about 0.047 inches. This was most likely another cause for noisy position estimates which ultimately affected the noise in the servo motors.
+
+Once I had camera data, I was able to do use the CamShift algorithm to track the position of the ball. The only thing that CamShift needs to create a bounding box is a mask, or a binary image. To get the best 
