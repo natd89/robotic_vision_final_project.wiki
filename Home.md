@@ -28,5 +28,7 @@ A note before I discuss the dynamics of the system. The only reason to develop d
 
 I first split up the dynamics into two equations: 1) the XZ plane and 2) the YZ plane. 
 
+file:///home/nathan/Pictures/fbd_bb_robot.png
+
 # Robot Control 
 # Robot Vision
