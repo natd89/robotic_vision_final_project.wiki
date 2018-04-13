@@ -35,7 +35,7 @@ Using these two equations the state space representation is shown below as:
 
 # Robot Control 
 
-We can now use the equations of motion to form an LQR controller. In order to do this I had to install the python control systems library found at http://python-control.readthedocs.io/en/latest/intro.html. The function to use is the `K = control.lqr(A,B,Q,R)`. The Q matrix is a waiting matrix on the states and is the same size as A. R is an input waiting matrix that is a square matrix with dimensions matching the total number of inputs _u_. The input _u_ is equal to _Kx_ where _x_ equals your state vector. The following link shows the code for my LQR controller.
+We can now use the equations of motion to form an LQR controller. In order to do this I had to install the python control systems library found at http://python-control.readthedocs.io/en/latest/intro.html. The function to use is the `K = control.lqr(A,B,Q,R)`. The Q matrix is a waiting matrix on the states and is the same size as A. R is an input waiting matrix that is a square matrix with dimensions matching the total number of inputs _u_. The input _u_ is calculated as follows, `u=K*x`, where _x_ equals your state vector. The following link shows the code for my LQR controller.
 
 https://github.com/natd89/robotic_vision_final_project/blob/master/lqr_control.py 
 
