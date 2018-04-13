@@ -26,9 +26,10 @@ This project is broken up into three sections: 1) _Robot Dynamics_, 2) _Robot Co
 # Robot Dynamics
 A note before I discuss the dynamics of the system. The only reason to develop dynamic equations is to come up with a model that can be used for model based control or simulation. Simulating the robot was out of the scope of this project, so I ignore that, but I was interested in using LQR for the controller. Since LQR is model based control I needed the dynamics of the system which were relatively straight forward.
 
-I first split up the dynamics into two equations: 1) the XZ plane and 2) the YZ plane. 
+I first split up the dynamics into two equations: 1) the XZ plane and 2) the YZ plane.The image below shows a free body diagram of the two side views.
 
-***
 ![ball balancing robot](https://github.com/natd89/robotic_vision_final_project/blob/master/fbd_bb_robot.png)
+
+This of course is a very broad simplification of the actual dynamics. When the _full_ equations of motion are linearized they simplify quite nicely, and the separate 2-D views are an appropriate approximation. \theta is defined as a positive rotation about the x axis and \phi is defined as a positive rotation about the y axis.
 # Robot Control 
 # Robot Vision
