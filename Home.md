@@ -5,7 +5,7 @@ The goal of this project was to build a simple robot that could balance a ball o
 
 ### Overall Control Architecture
 
-![control architecture](https://github.com/natd89/robotic_vision_final_project/blob/master/bb_robot_architecture2.png)
+![control architecture](https://github.com/natd89/robotic_vision_final_project/blob/master/bb_robot_architecture.png)
 
 ### List of Materials
 
