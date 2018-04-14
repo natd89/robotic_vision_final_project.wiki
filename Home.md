@@ -1,7 +1,7 @@
 # Project Overview
 Welcome to the robotic_vision_final_project wiki!
 
-The goal of this project was to build a simple robot that could balance a ball on a platform while simultaneously controlling the ball's position, using a raspberry pi and two servo motors.  The RPi 3 would be used to run the computer vision and control algorithms. The RPi camera would be used for position feedback for the controller.
+The goal of this project was to build a simple robot that could balance a ball on a platform while simultaneously controlling the ball's position, using a raspberry pi, an Arduino Pro Mini, and two servo motors.  The RPi 3 is used to run the computer vision and control algorithms, while the RPi camera would be used for position feedback for the controller. The Arduino is only used to generate PWM for the servo motors. The RPi computes position using the camera feedback, runs the feedback through a PID or LQR controller, and sends out servo commands to the Arduino Pro Mini which controls the servo positions.
 
 ### Overall Control Architecture
 
