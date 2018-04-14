@@ -9,6 +9,7 @@ The goal of this project was to build a simple robot that could balance a ball o
 
 ### Build Images
 
+[Link to Images](https://github.com/natd89/robotic_vision_final_project/tree/master/Build%20Images%20for%20BB%20Robot)
 
 ### List of Materials
 
