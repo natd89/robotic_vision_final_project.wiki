@@ -43,7 +43,7 @@ Here's a video of the LQR controller in action (I didn't spend a lot of time on 
 
 https://youtu.be/3-jmWaUG50Y
 
-LQR wasn't working as well as I had hoped, and I'm pretty sure its to errors from manufacturing (this was handmade, so errors can be expected). Because of errors introduced by manufacturing the ball just couldn't get to the 0 position without trying to really fidget with tuning parameters and servo motor offsets, etc. I decided to move to a PID controller since it wouldn't send specific servo positions but would just tell the servos if they needed to change by a certain amount. The code for the PID controller can be found below:
+LQR wasn't working as well as I had hoped, and I'm pretty sure its due to errors from manufacturing (this was handmade, so errors can be expected). Because of errors introduced by manufacturing the ball just couldn't get to the 0 position without trying to really fidget with tuning parameters and servo motor offsets, etc. I decided to move to a PID controller since it wouldn't send specific servo positions but would just tell the servos if they needed to change by a certain amount. The code for the PID controller can be found below:
 
 https://github.com/natd89/robotic_vision_final_project/blob/master/pid_control.py
 
@@ -56,6 +56,7 @@ Most of the performance improvement was due to the integrator getting rid of mos
 
 ![](https://docs.microsoft.com/en-us/windows/iot-core/media/pinmappingsrpi/rp2_pinout.png)
 ![](https://img00.deviantart.net/8f5c/i/2015/233/1/a/_arduino_r___like_pro_mini_pinout_diagram_by_adlerweb-d96h91k.png)
+
 # Robot Vision
 
 Using OpenCV on the RPi was not as straight forward as it usually is in Linux. The first obstacle is downloading it on the RPi, but there are some good helps online if you google 'how to install OpenCV on Raspberry Pi 3'. The second obstacle was figuring out how to access and get information from the RPi camera. The link that helped me the most in overcoming this obstacle is below:
@@ -64,4 +65,7 @@ Using OpenCV on the RPi was not as straight forward as it usually is in Linux. T
 
 I had to modify the image size in order to get the frame rate I wanted. I wanted more than 30 frames per second, but when I first turned on the camera and ran my code, I was getting frames at about 5hz. I needed more so I had to shrink my image size down quite a bit. The lowest resolution I used was 160x128. This still gave me a good enough resolution for positioning. A length of 128 pixels was equivalent to about 6 inches, which meant that my position resolution was about 0.047 inches. This was most likely another cause for noisy position estimates which ultimately affected the noise in the servo motors.
 
-Once I had camera data, I was able to do use the CamShift algorithm to track the position of the ball. The only thing that CamShift needs to create a bounding box is a mask, or a binary image. To get the best 
+Once I had camera data, I was able to do use the CamShift algorithm to track the position of the ball. The only thing that CamShift needs to create a bounding box is a mask, or a binary image. I found it difficult to get a good mask using HSV images. I found the most effective method for creating a mask was to place a white piece of paper on the platform and use a black ball to obtain a high contrast between the platform and the ball. I then thresholded the image so that only black colors would be seen in the binary image. There was still some noise due to shadows from the camera support frame, so I had to use OpenCV's erode and dilate functions to get rid of noise. This cleared up the image enough to allow for good position estimation. A link to the vision code for the project is listed below:
+
+https://github.com/natd89/robotic_vision_final_project/blob/master/video_cam_shift.py
+
