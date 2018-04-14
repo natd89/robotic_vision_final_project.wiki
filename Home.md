@@ -57,6 +57,10 @@ Most of the performance improvement was due to the integrator getting rid of mos
 ![](https://docs.microsoft.com/en-us/windows/iot-core/media/pinmappingsrpi/rp2_pinout.png)
 ![](https://img00.deviantart.net/8f5c/i/2015/233/1/a/_arduino_r___like_pro_mini_pinout_diagram_by_adlerweb-d96h91k.png)
 
+Here's the servo command code used on the Arduino: 
+
+https://github.com/natd89/robotic_vision_final_project/blob/master/arduiono_i2c.ino
+
 # Robot Vision
 
 Using OpenCV on the RPi was not as straight forward as it usually is in Linux. The first obstacle is downloading it on the RPi, but there are some good helps online if you google 'how to install OpenCV on Raspberry Pi 3'. The second obstacle was figuring out how to access and get information from the RPi camera. The link that helped me the most in overcoming this obstacle is below:
