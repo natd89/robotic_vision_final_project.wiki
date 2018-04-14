@@ -13,7 +13,8 @@ The goal of this project was to build a simple robot that could balance a ball o
 2. [2 X Servo Motors](https://hobbyking.com/en_us/hxt-5010-twin-bearing-digital-servo-6-9kg-0-16sec-39-2g.html) 
 3. [Raspberry Pi Camera](https://www.amazon.com/gp/product/B01ER2SKFS/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)
 4. [Arduino Pro Mini](https://www.sparkfun.com/products/11113) 
-5. Miscellaneous Electronics Stuff
+5. [DXF for Platform Build](https://github.com/natd89/robotic_vision_final_project/blob/master/ballBallancingJig.dxf)
+6. Miscellaneous Electronics Stuff
    * jumper wires
    * breadboard
    * capacitors
